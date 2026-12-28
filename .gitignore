@@ -1,0 +1,7 @@
+# raw logs are downloaded by get_data.py, not committed
+data/raw/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+# private prep notes, not part of the repo
+INTERVIEW_NOTES.md

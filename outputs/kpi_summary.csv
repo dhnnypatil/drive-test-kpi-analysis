@@ -1,0 +1,4 @@
+,samples,rsrp_mean_dbm,rsrp_p10_dbm,sinr_mean_db,sinr_p10_db,dl_mean_mbps,dl_median_mbps,dl_p10_mbps,pct_rsrp_below_-110,pct_sinr_below_0,pct_dl_below_5mbps
+all,20430.0,-84.4,-100.0,5.2,-5.0,34.7,11.0,0.9,0.9,27.7,25.3
+5G NSA,12364.0,-82.6,-97.0,5.3,-6.0,49.6,17.3,1.0,0.5,28.8,18.5
+LTE,8066.0,-87.2,-104.0,5.0,-4.0,11.9,7.3,0.8,1.4,25.9,35.7

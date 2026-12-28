@@ -1,0 +1,100 @@
+bin_x,bin_y,samples,drives,lat,lon,rsrp_median,sinr_median,dl_median_mbps,share_5g,coverage_hole,poor_quality,low_throughput,likely_cause,flagged
+75,41,7,1,51.920466,-8.396349,-112.0,-2.0,5.8,0.86,True,False,False,weak coverage,True
+7,23,6,1,51.90424,-8.496179,-85.0,-3.0,1.8,1.0,False,True,True,interference,True
+20,35,15,2,51.915256,-8.476887,-93.0,-6.0,2.0,0.27,False,True,True,interference,True
+31,9,60,3,51.89205,-8.461429,-96.0,-4.0,2.1,0.15,False,True,True,interference,True
+8,21,6,1,51.902474,-8.494871,-83.0,-4.0,3.9,1.0,False,True,True,interference,True
+15,15,106,3,51.897315,-8.484355,-92.0,-4.5,4.1,0.22,False,True,True,interference,True
+15,29,22,2,51.910229,-8.484891,-96.0,-3.0,4.3,0.5,False,True,True,interference,True
+15,14,341,3,51.896763,-8.483684,-94.0,-6.0,4.4,0.08,False,True,True,interference,True
+21,35,13,2,51.915285,-8.47548,-88.0,-2.0,4.7,0.46,False,True,True,interference,True
+33,9,20,3,51.891789,-8.458212,-98.5,-8.0,4.9,0.5,False,True,True,interference,True
+16,14,523,3,51.89676,-8.483441,-95.0,-7.0,5.0,0.59,False,True,False,interference,True
+22,24,48,6,51.905594,-8.473463,-80.0,-1.0,5.5,0.15,False,True,False,interference,True
+24,12,28,2,51.895118,-8.470835,-85.0,-6.0,5.6,0.36,False,True,False,interference,True
+30,15,9,1,51.897385,-8.462743,-89.0,-2.0,5.6,0.0,False,True,False,interference,True
+7,12,30,2,51.894511,-8.495546,-96.0,-1.0,5.9,0.0,False,True,False,interference,True
+26,18,35,1,51.900007,-8.467799,-73.0,-3.0,6.4,0.0,False,True,False,interference,True
+19,35,27,2,51.91513,-8.478622,-95.0,-4.0,6.5,0.59,False,True,False,interference,True
+7,25,17,1,51.906091,-8.496244,-95.0,-1.0,6.6,0.29,False,True,False,interference,True
+12,18,13,1,51.900187,-8.488845,-96.0,-8.0,6.7,1.0,False,True,False,interference,True
+6,12,8,1,51.894257,-8.496915,-81.0,-0.5,6.8,0.0,False,True,False,interference,True
+15,30,13,2,51.911021,-8.483932,-99.0,-2.0,6.8,0.0,False,True,False,interference,True
+11,13,18,2,51.895573,-8.4896,-88.0,-4.5,7.1,0.44,False,True,False,interference,True
+5,19,8,1,51.901138,-8.498604,-98.5,-9.5,7.4,1.0,False,True,False,interference,True
+18,34,25,1,51.914801,-8.48023,-96.0,-1.0,7.7,0.56,False,True,False,interference,True
+30,9,66,1,51.892025,-8.462298,-90.0,-6.0,7.7,0.17,False,True,False,interference,True
+32,9,19,3,51.891975,-8.459701,-95.0,-1.0,7.7,0.42,False,True,False,interference,True
+18,12,50,2,51.894708,-8.479539,-91.0,-7.0,8.2,1.0,False,True,False,interference,True
+16,32,19,2,51.912969,-8.483401,-98.0,-1.0,8.3,0.37,False,True,False,interference,True
+28,18,44,1,51.899691,-8.464853,-76.0,-1.0,9.0,0.25,False,True,False,interference,True
+20,13,21,2,51.89529,-8.476597,-82.0,-4.0,11.1,0.9,False,True,False,interference,True
+4,19,8,1,51.901192,-8.500182,-91.5,-2.5,11.2,1.0,False,True,False,interference,True
+37,8,29,3,51.8913,-8.452173,-98.0,-3.0,12.0,0.69,False,True,False,interference,True
+19,12,21,2,51.895065,-8.478074,-94.0,-6.0,12.7,1.0,False,True,False,interference,True
+3,19,9,1,51.901167,-8.501757,-100.0,-6.0,16.5,1.0,False,True,False,interference,True
+13,28,21,2,51.908876,-8.486872,-91.0,-4.0,16.8,0.95,False,True,False,interference,True
+73,2,126,2,51.885529,-8.400151,-88.0,-2.5,17.4,1.0,False,True,False,interference,True
+79,4,10,2,51.887499,-8.391273,-87.5,-0.5,17.6,1.0,False,True,False,interference,True
+79,8,10,2,51.891416,-8.391122,-100.0,-7.5,18.8,1.0,False,True,False,interference,True
+22,18,46,3,51.900498,-8.473894,-76.0,-0.5,19.1,0.83,False,True,False,interference,True
+22,33,75,1,51.913999,-8.473493,-87.0,-2.0,20.1,1.0,False,True,False,interference,True
+8,25,10,1,51.906294,-8.494796,-93.0,-3.5,20.2,1.0,False,True,False,interference,True
+14,26,100,1,51.90761,-8.485269,-94.0,-4.0,20.4,1.0,False,True,False,interference,True
+77,2,6,1,51.885558,-8.39331,-84.0,-8.0,20.4,1.0,False,True,False,interference,True
+14,14,8,1,51.896309,-8.485246,-82.0,-0.5,20.5,1.0,False,True,False,interference,True
+75,3,155,3,51.886647,-8.396267,-87.0,-1.0,22.7,1.0,False,True,False,interference,True
+79,9,12,2,51.892248,-8.391694,-100.0,-5.0,24.3,1.0,False,True,False,interference,True
+13,19,48,1,51.901224,-8.486878,-81.0,-1.0,24.8,0.96,False,True,False,interference,True
+78,2,5,1,51.885872,-8.392523,-72.0,-3.0,24.9,1.0,False,True,False,interference,True
+30,14,12,1,51.896507,-8.462277,-84.0,-1.0,29.9,0.92,False,True,False,interference,True
+63,6,36,2,51.889605,-8.414374,-90.0,-0.5,39.3,1.0,False,True,False,interference,True
+72,3,88,6,51.886492,-8.401423,-81.0,-0.5,40.2,1.0,False,True,False,interference,True
+13,13,49,1,51.895946,-8.486705,-92.0,-4.0,78.1,1.0,False,True,False,interference,True
+22,13,31,2,51.895598,-8.473659,-80.0,-3.0,78.3,0.84,False,True,False,interference,True
+12,13,10,1,51.895719,-8.488144,-90.5,-1.5,79.1,1.0,False,True,False,interference,True
+78,10,7,2,51.893115,-8.392345,-99.0,-1.0,84.2,1.0,False,True,False,interference,True
+76,3,46,2,51.886801,-8.395953,-92.0,-2.5,85.0,1.0,False,True,False,interference,True
+25,18,7,1,51.90016,-8.469249,-76.0,-4.0,103.2,0.71,False,True,False,interference,True
+23,33,5,1,51.913592,-8.473257,-80.0,-3.0,121.7,1.0,False,True,False,interference,True
+27,13,29,2,51.895298,-8.466533,-85.0,-5.0,121.7,1.0,False,True,False,interference,True
+23,13,25,2,51.895479,-8.472209,-82.0,-3.0,139.5,0.8,False,True,False,interference,True
+23,34,6,1,51.914524,-8.473332,-80.0,-3.0,146.2,1.0,False,True,False,interference,True
+63,7,47,1,51.889768,-8.414023,-92.0,-3.0,162.8,1.0,False,True,False,interference,True
+62,6,74,3,51.889078,-8.41526,-91.5,-2.0,200.7,1.0,False,True,False,interference,True
+77,15,7,2,51.897391,-8.393462,-110.0,-1.0,0.0,0.71,False,False,True,marginal SINR,True
+77,45,6,1,51.923931,-8.394309,-107.0,-3.0,0.1,1.0,False,False,True,marginal SINR,True
+76,41,28,4,51.921025,-8.395653,-110.0,-3.0,0.8,0.79,False,False,True,marginal SINR,True
+21,19,93,5,51.900595,-8.475477,-76.0,1.0,1.6,0.6,False,False,True,marginal SINR,True
+74,60,6,1,51.937825,-8.39905,-97.0,14.0,1.7,1.0,False,False,True,other (load / scheduling / backhaul),True
+75,40,38,4,51.91994,-8.396501,-105.0,-3.5,1.7,0.29,False,False,True,marginal SINR,True
+75,39,39,4,51.919054,-8.396414,-105.0,-4.0,2.0,0.05,False,False,True,marginal SINR,True
+11,18,6,1,51.899705,-8.490245,-101.5,-9.0,2.3,0.67,False,False,True,marginal SINR,True
+77,43,23,4,51.922729,-8.394325,-104.0,-4.0,2.6,0.74,False,False,True,marginal SINR,True
+4,15,29,1,51.897319,-8.499894,-85.0,4.0,2.8,0.0,False,False,True,marginal SINR,True
+6,11,9,1,51.894241,-8.496953,-83.0,7.0,2.9,0.0,False,False,True,other (load / scheduling / backhaul),True
+5,16,37,1,51.897866,-8.498704,-90.0,8.0,3.0,0.0,False,False,True,other (load / scheduling / backhaul),True
+53,35,7,1,51.915221,-8.429252,-107.0,8.0,3.1,0.0,False,False,True,other (load / scheduling / backhaul),True
+75,38,121,4,51.917829,-8.39727,-105.0,0.0,3.2,0.44,False,False,True,marginal SINR,True
+2,11,8,1,51.893953,-8.502747,-90.0,5.0,3.4,0.0,False,False,True,other (load / scheduling / backhaul),True
+7,22,13,1,51.903346,-8.495524,-72.0,14.0,3.4,1.0,False,False,True,other (load / scheduling / backhaul),True
+44,9,7,1,51.891557,-8.44162,-107.0,-2.0,3.4,1.0,False,False,True,marginal SINR,True
+46,9,24,3,51.892052,-8.438997,-97.0,1.0,3.4,0.0,False,False,True,marginal SINR,True
+77,44,18,3,51.923595,-8.394136,-107.0,-5.0,3.5,0.67,False,False,True,marginal SINR,True
+73,37,31,2,51.917552,-8.399219,-105.0,-1.0,3.6,0.0,False,False,True,marginal SINR,True
+5,11,17,2,51.893964,-8.498465,-84.0,10.0,3.7,0.0,False,False,True,other (load / scheduling / backhaul),True
+76,46,22,4,51.925418,-8.395405,-100.0,0.0,3.7,0.73,False,False,True,marginal SINR,True
+76,45,22,4,51.924529,-8.394899,-104.0,-4.5,3.8,0.68,False,False,True,marginal SINR,True
+12,14,11,1,51.896434,-8.488864,-85.0,4.0,3.9,0.0,False,False,True,marginal SINR,True
+28,34,19,2,51.914267,-8.464669,-87.0,0.0,3.9,0.0,False,False,True,marginal SINR,True
+53,34,113,1,51.914767,-8.428839,-110.0,1.0,3.9,0.0,False,False,True,marginal SINR,True
+54,35,35,1,51.915421,-8.427837,-107.0,9.0,3.9,0.31,False,False,True,other (load / scheduling / backhaul),True
+75,62,8,1,51.939446,-8.397339,-108.0,8.5,3.9,1.0,False,False,True,other (load / scheduling / backhaul),True
+76,42,28,4,51.921868,-8.394854,-106.0,-3.0,3.9,0.79,False,False,True,marginal SINR,True
+10,13,15,2,51.895314,-8.491031,-89.0,2.0,4.0,0.4,False,False,True,marginal SINR,True
+74,66,9,1,51.943135,-8.398228,-89.0,20.0,4.0,1.0,False,False,True,other (load / scheduling / backhaul),True
+51,39,32,4,51.918723,-8.431782,-110.0,-3.0,4.1,0.41,False,False,True,marginal SINR,True
+2,12,232,1,51.89497,-8.502642,-89.0,3.0,4.3,0.0,False,False,True,marginal SINR,True
+16,33,6,1,51.913973,-8.482915,-106.0,-6.0,4.4,0.67,False,False,True,marginal SINR,True
+11,24,6,1,51.90566,-8.489973,-80.5,11.0,4.5,1.0,False,False,True,other (load / scheduling / backhaul),True
+55,38,51,6,51.918338,-8.425977,-106.0,-1.0,4.9,0.12,False,False,True,marginal SINR,True
