@@ -83,7 +83,7 @@ ones an optimisation engineer asks after a drive:
 - **SINR drives LTE throughput.** LTE median throughput rises from 4.8 Mbps at SINR < 0 dB to
   7.4 Mbps at 0 to 13 dB and 11.5 Mbps at ≥ 13 dB.
 - **5G NSA roughly doubles median throughput (17.3 vs 7.3 Mbps)** and is almost flat against the
-  logged SINR. That is expected: in NSA mode the logged RSRP/SINR belong to the LTE anchor cell,
+  logged SINR above about −6 dB (below that it drops sharply). The flat part is expected: in NSA mode the logged RSRP/SINR belong to the LTE anchor cell,
   while most of the data rides on the NR carrier, so LTE radio quality is a weak predictor of 5G
   throughput.
 - **Correlations are moderate.** Spearman RSRP–throughput 0.29, SINR–throughput 0.17,
