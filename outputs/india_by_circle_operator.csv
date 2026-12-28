@@ -1,0 +1,77 @@
+circle,operator,tests,median_speed_mbps,median_signal_dbm,slow,weak_signal,flagged
+Madhya Pradesh,Jio,20881,76.2,-62.0,False,False,False
+Maharashtra,Jio,13958,68.3,-90.0,False,False,False
+Orissa,Jio,9301,59.9,-90.0,False,False,False
+Kolkata,Jio,8478,46.6,-90.0,False,False,False
+Mumbai,Jio,17903,31.8,-92.0,False,False,False
+Chennai,Jio,3127,30.0,-90.0,False,False,False
+UP East,Jio,16732,28.6,-90.0,False,False,False
+Karnataka,Jio,8861,27.6,-90.0,False,False,False
+Bihar,Jio,11452,26.8,-90.0,False,False,False
+Tamil Nadu,Jio,11049,24.0,-90.0,False,False,False
+Gujarat,Jio,9466,22.5,-90.0,False,False,False
+Rajasthan,Jio,7704,22.3,-90.0,False,False,False
+Punjab,Jio,6699,21.3,-90.0,False,False,False
+Delhi,Jio,8016,19.5,-90.0,False,False,False
+Jammu & Kashmir,Vi,611,19.0,-95.0,False,False,False
+Madhya Pradesh,Vi,5067,18.6,-94.0,False,False,False
+Chennai,Vi,918,18.1,-95.0,False,False,False
+Andhra Pradesh,Jio,12429,17.7,-92.0,False,False,False
+Kerala,Jio,13078,17.7,-95.0,False,False,False
+West Bengal,Vi,1295,16.3,-101.0,False,True,True
+UP West,Jio,7519,15.9,-90.0,False,False,False
+Mumbai,Vi,1788,15.4,-96.0,False,False,False
+UP East,Vi,2645,15.2,-100.0,False,False,False
+Punjab,Vi,1098,14.4,-91.0,False,False,False
+Tamil Nadu,Vi,2182,13.6,-98.0,False,False,False
+West Bengal,Jio,5145,13.6,-91.0,False,False,False
+Maharashtra,Vi,5076,13.3,-100.0,False,False,False
+Orissa,Vi,288,13.2,-93.0,False,False,False
+Haryana,Jio,1936,12.3,-94.0,False,False,False
+Orissa,Airtel,1637,11.6,-98.0,False,False,False
+Kolkata,Vi,1368,11.4,-98.0,False,False,False
+Gujarat,Airtel,2647,11.0,-98.0,False,False,False
+Kolkata,Airtel,1660,11.0,-95.0,False,False,False
+Punjab,Airtel,2602,10.8,-94.0,False,False,False
+Delhi,Vi,2047,10.5,-95.0,False,False,False
+Andhra Pradesh,Airtel,6383,10.0,-96.0,False,False,False
+Kerala,Vi,2897,9.8,-104.0,False,True,True
+Madhya Pradesh,Airtel,2358,9.8,-97.0,False,False,False
+UP West,Airtel,2998,9.8,-96.0,False,False,False
+Gujarat,Vi,2587,9.6,-96.0,False,False,False
+Assam,Jio,2835,9.5,-91.0,False,False,False
+Tamil Nadu,Airtel,5483,9.1,-99.0,False,False,False
+Assam,Vi,805,9.1,-92.0,False,False,False
+Chennai,Airtel,1593,9.0,-94.0,False,False,False
+Jammu & Kashmir,Jio,543,9.0,-95.0,False,False,False
+Delhi,Airtel,4242,8.9,-94.0,False,False,False
+Himachal Pradesh,Airtel,321,8.9,-98.0,False,False,False
+Maharashtra,Airtel,4939,8.9,-99.0,False,False,False
+North East,Vi,119,8.7,-95.0,False,False,False
+Himachal Pradesh,Vi,133,8.7,-93.0,False,False,False
+Haryana,Airtel,1146,8.7,-96.0,False,False,False
+Haryana,Vi,601,8.7,-99.0,False,False,False
+Bihar,Airtel,7303,8.5,-99.0,False,False,False
+Rajasthan,Airtel,2711,8.5,-98.0,False,False,False
+UP East,Airtel,7041,8.5,-95.0,False,False,False
+North East,Jio,621,8.4,-93.0,False,False,False
+Himachal Pradesh,Jio,1196,8.2,-95.0,False,False,False
+UP West,Vi,1130,8.1,-97.0,False,False,False
+Karnataka,Vi,1213,8.1,-93.0,False,False,False
+Karnataka,Airtel,4446,8.1,-98.0,False,False,False
+West Bengal,Airtel,1431,8.0,-99.0,True,False,True
+Kerala,Airtel,5127,7.7,-103.0,True,True,True
+Rajasthan,Vi,1412,7.6,-96.0,True,False,True
+Jammu & Kashmir,Airtel,430,6.9,-96.0,True,False,True
+Mumbai,Airtel,1654,6.6,-94.0,True,False,True
+Assam,Airtel,527,6.1,-101.0,True,True,True
+Himachal Pradesh,BSNL,163,5.6,-93.0,True,False,True
+Maharashtra,BSNL,1279,4.5,-92.0,True,False,True
+North East,Airtel,436,4.5,-96.0,True,False,True
+Andhra Pradesh,Vi,408,4.0,-97.0,True,False,True
+Bihar,Vi,504,3.9,-98.0,True,False,True
+UP East,BSNL,105,2.5,-94.0,True,False,True
+Tamil Nadu,BSNL,236,2.5,-91.0,True,False,True
+Madhya Pradesh,BSNL,148,1.8,-90.0,True,False,True
+Andhra Pradesh,BSNL,788,1.7,-88.0,True,False,True
+Kerala,BSNL,228,1.7,-99.0,True,False,True

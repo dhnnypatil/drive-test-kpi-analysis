@@ -3,7 +3,8 @@
 A small RF optimisation exercise on real drive-test logs from a commercial LTE / 5G NSA network.
 The script cleans the logs, classifies every sample against common RSRP and SINR bands, grids the
 route into 100 m bins and flags **coverage holes**, **poor-quality (interference) zones** and
-**low-throughput zones**, with a likely cause for each.
+**low-throughput zones**, with a likely cause for each. A shorter [second part](#india-trai-myspeed)
+looks at crowdsourced 4G speed tests from India.
 
 ![Coverage map](outputs/figures/coverage_map.png)
 
@@ -111,14 +112,65 @@ ones an optimisation engineer asks after a drive:
 - Thresholds are generic textbook bands, not this operator's targets.
 - The data is from 2019–2020; the network has changed since.
 
+## India: TRAI MySpeed
+
+A second, separate look at mobile performance: crowdsourced speed tests from India, published by the
+regulator TRAI (`india_myspeed.py`).
+
+**Data.** The three most recent monthly files still publicly available: **March to May 2022**. TRAI's
+site no longer serves the monthly CSVs, so `get_data.py` fetches the Internet Archive's copies of
+TRAI's own files. After keeping 4G download tests with a valid signal strength, 895,610 tests remain.
+These months are before India's 5G launch (October 2022), so there is no 4G vs 5G comparison.
+
+**Method.** Median speed and signal per operator, technology and circle (licence area), ignoring
+groups with fewer than 100 tests. A circle/operator pair is flagged as weak if its median speed is in
+the bottom 20% of pairs or its median signal is below −100 dBm. Signal strength uses the same bands as
+the Cork analysis, but **MySpeed does not say whether its value is RSRP or RSSI, so the bands are only
+indicative**.
+
+| Operator | Tests | Median DL (Mbps) | Median signal (dBm) | Median DL without the −90 dBm values* |
+|---|---|---|---|---|
+| Jio | 513,767 | 15.6 | −92 | 13.0 |
+| Vi | 114,593 | 13.6 | −98 | 13.5 |
+| Airtel | 263,705 | 10.4 | −97 | 10.3 |
+| BSNL | 3,545 | 2.6 | −92 | 2.5 |
+
+\* 15% of Jio's tests report exactly −90 dBm, against 2 to 4% for the other operators, and their median
+speed is 58 Mbps. This looks like a placeholder rather than a measurement. The tests stay in the
+tables but are left out of the speed vs signal chart.
+
+- **Speed rises with signal strength.** From the "very poor" to the "excellent" band the median goes
+  from 5.7 to 22.8 Mbps on Jio, 5.5 to 16.2 on Airtel and 7.7 to 21.0 on Vi.
+- **Jio's lead over Vi is not robust.** It disappears once the suspect −90 dBm values are removed.
+- **18 of 76 circle/operator pairs are flagged:** 16 for low speed and 4 for weak signal, with 2
+  (Airtel in Assam and in Kerala) flagged for both. Most slow pairs have a usable median signal, so
+  signal strength alone does not explain them; this data cannot show whether the cause is load,
+  spectrum or interference. 17 of the 18 are still flagged without the −90 dBm values.
+- **Kerala has the weakest signal:** the median is below −100 dBm for both Airtel and Vi.
+
+![Median speed by operator and circle](outputs/figures/india_speed_heatmap.png)
+![Speed vs signal band](outputs/figures/india_speed_vs_signal.png)
+
+**Limitations**
+
+- **Crowdsourced:** users choose when and where to test, and one user can run many tests. The files
+  have no user ID or timestamp, so repeats cannot be removed.
+- **No location** below circle level, and only 34% of the tests have a circle. For Jio those tests
+  are much faster than the rest (median 28.0 vs 12.4 Mbps), so circle results are not representative.
+- **No SINR**, so coverage and interference problems cannot be separated as they are for Cork.
+- **The phone mix varies** between operators and circles, which affects both speed and signal.
+- **The data is from 2022** and does not describe today's networks. It should not be compared directly
+  with the Cork results, which come from one phone on a continuous download.
+
 ## How to run
 
 ```bash
 # Python 3.10 or newer
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python get_data.py    # downloads the 16 drive logs into data/raw/
-python analyse.py     # writes outputs/ and outputs/figures/
+python get_data.py        # downloads the 16 drive logs and 3 TRAI files (about 62 MB, slow server)
+python analyse.py         # Cork: writes outputs/ and outputs/figures/
+python india_myspeed.py   # India: same folders, files start with india_
 ```
 
 Outputs:
@@ -129,11 +181,21 @@ Outputs:
 | `outputs/kpi_summary.csv` | KPI summary, overall and per technology |
 | `outputs/kpi_by_drive.csv` | KPI summary per drive |
 | `outputs/flagged_bins.csv` | every flagged 100 m bin with its KPIs and likely cause |
-| `outputs/figures/*.png` | coverage map, distributions, relationships |
+| `outputs/figures/*.png` | coverage map, distributions, relationships, India charts |
+| `outputs/india_results.md` | the full printed India report, with data checks |
+| `outputs/india_by_circle.csv` | India medians per circle |
+| `outputs/india_by_circle_operator.csv` | India medians and weak flags per circle and operator |
 
 Thresholds and bin size are constants at the top of `analyse.py`, so they are easy to change.
 
 ## Credit
 
-Data © the authors of the dataset above, used under GPL-3.0. Please cite their paper if you
+Cork data © the authors of the dataset above, used under GPL-3.0. Please cite their paper if you
 reuse the data.
+
+India data: Telecom Regulatory Authority of India (TRAI), MySpeed monthly data, March to May 2022,
+<https://myspeed.trai.gov.in>. India's AIKosh portal
+[lists this dataset](https://aikosh.indiaai.gov.in/home/datasets/details/month_wise_all_india_crowdsourced_mobile_speed_measurement.html)
+under the Government Open Data License - India (GODL), and it is also catalogued on
+[data.gov.in](https://data.gov.in/catalog/myspeed-crowdsourced-mobile-data-speeds). TRAI does not
+endorse this analysis. File copies are served by the [Internet Archive](https://web.archive.org).
